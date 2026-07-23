@@ -1,0 +1,25 @@
+# Core deep learning
+tensorflow==2.21.0        # or tensorflow-cpu if you don't have a GPU
+
+# Music / MIDI processing
+music21==9.1.0
+pretty_midi==0.2.10
+mido==1.3.2
+
+# Data & numerics
+numpy==1.26.4
+pandas==2.2.2
+
+# Visualization
+matplotlib==3.9.0
+
+# App / UI
+streamlit==1.38.0
+
+# Audio playback (optional, used for local .mid/.wav playback helpers)
+pygame==2.6.0
+
+# Note: In-browser WAV playback in app.py additionally requires the
+# `fluidsynth` binary + a General MIDI soundfont (e.g. FluidR3_GM.sf2)
+# installed at the OS level. These are NOT Python packages and are not
+# listed here -- see README.md "MIDI to WAV playback" section.
